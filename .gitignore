@@ -1,0 +1,24 @@
+# 1. SEGURIDAD (Lo más importante)
+# Ignora el archivo que contiene tus contraseñas reales
+.env
+
+# 2. ARCHIVOS TEMPORALES DE PYTHON
+# Ignora las carpetas que crea Python automáticamente al ejecutarse
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. ENTORNOS VIRTUALES
+# Ignora la carpeta de librerías (pesa mucho y no se debe subir)
+.venv/
+venv/
+env/
+
+# 4. ARCHIVOS DE SISTEMA
+# Basura de Windows o Mac que no aporta nada al código
+.DS_Store
+Thumbs.db
+
+# 5. RESULTADOS GENERADOS (Opcional)
+# Si quieres que el repositorio esté limpio, ignoramos el PDF generado
+ reporte_final.pdf
