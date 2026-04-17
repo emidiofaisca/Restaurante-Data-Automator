@@ -15,10 +15,13 @@ A diferencia de un simple conversor, este sistema actúa como un consultor autom
 * **Logging:** Registro detallado de eventos (INFO, WARNING, ERROR) para un mantenimiento sencillo.
 * **Modularidad:** Uso de `pathlib` para asegurar que el script funcione en Windows, Mac o Linux sin cambios.
 
-## 📈 Vista Previa del Reporte
-[![Vista Previa del Reporte](preview_reporte.png)](reporte_final.pdf)
-*(Haz clic en la imagen para ver el PDF completo)*
+## 📈 Reporte Generado
+Puedes ver el resultado final aquí:
 
+* [Descargar Reporte PDF](./reporte_final.pdf)
+* [Ver Vista Previa del PDF](./reporte_final.pdf)
+
+[![Vista Previa del Reporte](preview_reporte.png)](./reporte_final.pdf)
 ## 📦 Instalación y Configuración
 
 1. **Clonar el repositorio:**
